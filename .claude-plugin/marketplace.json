@@ -1,0 +1,13 @@
+{
+  "name": "nstack-marketplace",
+  "owner": {
+    "name": "Sang Nguyen"
+  },
+  "description": "NStack private-development source catalog. Release-bearing distribution requires separate approval.",
+  "plugins": [
+    {
+      "name": "nstack",
+      "source": "./"
+    }
+  ]
+}

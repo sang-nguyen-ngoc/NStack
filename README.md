@@ -1,3 +1,15 @@
 # NStack
 
-Standalone product repository. Implementation has not started.
+NStack is a personalized black-box functional QA engineering framework derived from Pstack, with Claude Code as its sole initial runtime. It coordinates scoped work over shared policies and project-owned mechanisms. It does not require application source access. Automated visual correctness is excluded; human visual testing and diagnostic screenshots remain distinct.
+
+The private development source includes 41 skills, four agent definitions and twelve workflow playbooks. O01 coordinates exploration, planning, automation engineering, data management, execution, diagnosis and reporting. Explicit owner initiation is required for repository refactoring and comprehensive coverage reconciliation. The two startup registrations and read-only Windows PowerShell helper support personal preflight. See the [maintenance guide](docs/maintenance.md) for controlled product changes.
+
+After authorized installation, use the [skill invocation guide](docs/usage.md#skill-invocations) to choose a bounded request. Each operation requires current grants and demonstrated readiness. Setup reports personal readiness for the requested scope. Orchestration checks the current scope and pauses work that depends on unavailable, insufficient, unauthorized, stale or unverified capabilities. Explanation answers without starting the proposed work. File authoring does not establish installed command discovery. See [usage and limits](docs/usage.md) and the [canonical entry contract](skills/orchestrate/references/entry-contract.md).
+
+Initial target is native Windows through the Claude Code VS Code extension, integrated-terminal CLI and standalone CLI. WSL2 and a fixed runtime version floor are not defaults. Actual feature/account/provider/interface readiness must be assessed before dependent use. Instructions and invocation metadata are not mechanical enforcement or proof of actual behavior.
+
+Default distribution direction is a user-level native plugin `nstack` from the standalone repository-root catalog `nstack-marketplace`. Development metadata intentionally omits an unapproved release version and NStack-wide license selection. Owner-approved revision/version/terms/source resolution and separate registration/install/update authority remain prerequisites. No installation, marketplace registration, operational onboarding, runtime experiment or publication has been performed by source authoring.
+
+Automation projects keep ordinary independently usable code/tests/helpers/configuration; no NStack installation/cache/private-state dependency is permitted. Personal activation/readiness/grants remain project-local and personally scoped under the [personal-state protocol](skills/orchestrate/references/personal-state.md); these source files create no operational records or exclusions. Installation/adoption/discovery/evaluation/suitability/usage are distinct.
+
+[Pinned provenance](docs/provenance.md), [attribution notice](NOTICE.md) and the unchanged [upstream MIT license](LICENSE.upstream) accompany this source. NStack product terms and release decisions remain separate.

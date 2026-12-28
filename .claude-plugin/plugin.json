@@ -1,0 +1,8 @@
+{
+  "name": "nstack",
+  "description": "Private-development foundation for scoped black-box functional QA engineering with Claude Code.",
+  "author": {
+    "name": "Sang Nguyen"
+  },
+  "repository": "https://github.com/sangnguyenngoc1173/NStack"
+}

@@ -3,7 +3,7 @@
   "owner": {
     "name": "Sang Nguyen"
   },
-  "description": "NStack private-development source catalog. Release-bearing distribution requires separate approval.",
+  "description": "Public development catalog for NStack, a Claude Code plugin for black-box functional QA.",
   "plugins": [
     {
       "name": "nstack",

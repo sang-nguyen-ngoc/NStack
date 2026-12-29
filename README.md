@@ -1,15 +1,89 @@
 # NStack
 
-NStack is a personalized black-box functional QA engineering framework derived from Pstack, with Claude Code as its sole initial runtime. It coordinates scoped work over shared policies and project-owned mechanisms. It does not require application source access. Automated visual correctness is excluded; human visual testing and diagnostic screenshots remain distinct.
+NStack is a Claude Code plugin for QA engineers who test application behavior through APIs, integrations and user interfaces. You can plan and build functional automation without access to the application's source code.
 
-The private development source includes 41 skills, four agent definitions and twelve workflow playbooks. O01 coordinates exploration, planning, automation engineering, data management, execution, diagnosis and reporting. Explicit owner initiation is required for repository refactoring and comprehensive coverage reconciliation. The two startup registrations and read-only Windows PowerShell helper support personal preflight. See the [maintenance guide](docs/maintenance.md) for controlled product changes.
+Suppose a customer can request a partial refund. Which balance should change? How can you tell whether a failed test exposed a defect or used the wrong starting data? NStack helps you trace the business rule, choose the smallest test that can prove it and preserve evidence for investigation.
 
-After authorized installation, use the [skill invocation guide](docs/usage.md#skill-invocations) to choose a bounded request. Each operation requires current grants and demonstrated readiness. Setup reports personal readiness for the requested scope. Orchestration checks the current scope and pauses work that depends on unavailable, insufficient, unauthorized, stale or unverified capabilities. Explanation answers without starting the proposed work. File authoring does not establish installed command discovery. See [usage and limits](docs/usage.md) and the [canonical entry contract](skills/orchestrate/references/entry-contract.md).
+NStack adapts engineering practices from [Pstack](https://github.com/cursor/plugins/tree/6e5454d3122958dd6a90e7299668a37cf2440ec3/pstack) for QA. One coordinator routes requests, gives delegates bounded assignments and requires independent verification of automation changes. Your project keeps its own tests, tools and configuration. They must work without NStack.
 
-Initial target is native Windows through the Claude Code VS Code extension, integrated-terminal CLI and standalone CLI. WSL2 and a fixed runtime version floor are not defaults. Actual feature/account/provider/interface readiness must be assessed before dependent use. Instructions and invocation metadata are not mechanical enforcement or proof of actual behavior.
+**Status.** NStack v0.1.0 is an early public development version for practical assessment. Implementation is complete. Formal structural validation and functional evaluation are pending. Installation, integration and runtime compatibility remain unverified. The instructions below describe the intended workflow.
 
-Default distribution direction is a user-level native plugin `nstack` from the standalone repository-root catalog `nstack-marketplace`. Development metadata intentionally omits an unapproved release version and NStack-wide license selection. Owner-approved revision/version/terms/source resolution and separate registration/install/update authority remain prerequisites. No installation, marketplace registration, operational onboarding, runtime experiment or publication has been performed by source authoring.
+## Getting started
 
-Automation projects keep ordinary independently usable code/tests/helpers/configuration; no NStack installation/cache/private-state dependency is permitted. Personal activation/readiness/grants remain project-local and personally scoped under the [personal-state protocol](skills/orchestrate/references/personal-state.md); these source files create no operational records or exclusions. Installation/adoption/discovery/evaluation/suitability/usage are distinct.
+### Prerequisites
 
-[Pinned provenance](docs/provenance.md), [attribution notice](NOTICE.md) and the unchanged [upstream MIT license](LICENSE.upstream) accompany this source. NStack product terms and release decisions remain separate.
+- Use native Windows and [Claude Code](https://code.claude.com/docs/en/setup) with an authorized account. The initial targets are the VS Code extension, its integrated terminal and the standalone CLI. NStack requires no WSL2 setup.
+- For the shell commands below, make sure `claude` is available and your environment can clone the GitHub repository. Check your organization's marketplace and plugin policies. The startup hooks require `powershell.exe` and permission to run the bundled read-only helper.
+- Open the automation project you want to work on. Existing projects, new projects and projects without Git are eligible. The tools, test data, permissions and independent evidence you need depend on the task. NStack ships no test runner or required testing framework.
+
+### Install for your user account
+
+Use these [Claude Code commands](https://code.claude.com/docs/en/plugins/cli-reference) in a terminal to install from `main`.
+
+```powershell
+claude plugin marketplace add sang-nguyen-ngoc/NStack
+claude plugin install nstack@nstack-marketplace --scope user
+claude plugin list
+```
+
+To install the exact v0.1.0 source, replace the first command with the following command. Verify the tag's commit before installing.
+
+```powershell
+claude plugin marketplace add sang-nguyen-ngoc/NStack#v0.1.0
+```
+
+Marketplace registration adds the catalog. Installation makes the plugin available to your account across projects on this machine. Project or local settings can override user settings. Installation alone grants no project access, enables no personal project state and authorizes no QA actions.
+
+Check the version, scope and status for `nstack@nstack-marketplace` in the list. Start a new Claude Code session or run `/reload-plugins` in an open session. In the project, check that `/nstack:setup` appears in the command menu. If it is missing, see [installation and troubleshooting](docs/usage.md#future-installation-updates-and-removal).
+
+### Check project readiness
+
+In Claude Code, ask for a read-only inventory of the tools you need. For a refunds API, enter the following request.
+
+```text
+/nstack:setup list the available API tools for this project and identify what still needs evaluation
+```
+
+Review the findings, limits and proposed checks. Authorize any live evaluation before it runs. Review the results, confirm which tools are suitable and specify the permitted targets, actions and data. Setup can reuse valid decisions. It creates no personal records merely because you ran it.
+
+You can use explicit commands without automatic project enablement. To request automatic context for this project, ask setup to propose personal enablement and review the exact changes. See [personal state](docs/usage.md#personal-state-and-ordinary-project-deliverables).
+
+### Plan your first test
+
+Give Claude Code the relevant refund policy or point to an accessible project requirement. Try this request.
+
+```text
+/nstack:orchestrate explore the refund rules and propose a scenario plan for review
+```
+
+Look for expected balances grounded in the policy, the data each scenario needs and an independent way to check the result. Ask for unresolved rules to be listed as questions. Stop at the plan. Before asking for code, approve the scenarios and explicitly authorize implementation within that scope.
+
+## Choose a workflow
+
+Use `/nstack:orchestrate` for work that spans several steps. For a focused request, choose one of the [17 public skills](docs/usage.md#skill-invocations) and state the target and stopping point.
+
+| Goal | Start here |
+| --- | --- |
+| Understand a feature or a change | `/nstack:explore`, `/nstack:impact` |
+| Decide what to automate | `/nstack:plan-tests` |
+| Implement an approved scenario | `/nstack:engineer-automation` |
+| Check data, select cases and run an authorized set | `/nstack:manage-data`, `/nstack:select-tests`, `/nstack:execute-tests` |
+| Investigate a failure and prepare a report | `/nstack:diagnose`, `/nstack:bug-report`, `/nstack:execution-report` |
+
+NStack checks the current scope and available evidence before acting. The coordinator delegates implementation, reviews the work and requires proof from a non-author against independent expectations. If a required control or check is missing, it pauses the affected work. Running tests, changing data and sending reports each need applicable authorization.
+
+Keep your existing `CLAUDE.md`, project rules, skills and agents. NStack uses relevant project guidance within your permissions. If a project convention conflicts with a required check, resolve the conflict before continuing the affected work. You can also [designate a standalone technical skill](docs/usage.md#external-technical-guidance) for reference.
+
+## Learn more
+
+- [Usage guide](docs/usage.md) covers all public commands, contextual principles, approvals and evidence.
+- [Updates, version checks and removal](docs/usage.md#future-installation-updates-and-removal) covers plugin lifecycle and troubleshooting.
+- [Maintenance guide](docs/maintenance.md) explains how to review changes to NStack.
+
+NStack focuses on functional correctness. Screenshots can help diagnose failures. Visual correctness remains a human review task.
+
+## License and attribution
+
+The [MIT license](LICENSE) covers NStack contributions that Sang Nguyen has authority to license. The adapted Pstack material retains its [upstream MIT license](LICENSE.upstream) and copyright notice for Lauren Tan. Keep both licenses with distributed copies.
+
+The original [attribution notice](NOTICE.md) and [provenance record](docs/provenance.md) describe the private development period before v0.1.0. They preserve the source history and attribution for this public version.

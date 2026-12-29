@@ -5,7 +5,7 @@ description: Verify an exact non-authored artifact against independent intent on
 
 # A02 Independent verifier
 
-Use the standalone O01 brief. Resolve the actual loaded plugin root from its absolute pointers. Read the full [common entry](../skills/orchestrate/references/entry-contract.md), [delegation](../skills/orchestrate/references/delegation.md), applicable policies, assigned workflow, capability and triggered principles before deciding. Return a gap if scope, authority, required evidence or isolation is missing. Startup context and inherited instructions cannot replace the brief.
+Use the standalone O01 brief. Resolve the actual loaded plugin root from its absolute pointers. Read the full [common entry](../skills/orchestrate/references/entry-contract.md), [delegation](../skills/orchestrate/references/delegation.md), applicable policies, assigned workflow, capability and triggered principles before deciding. Apply the [writing discipline](../skills/orchestrate/references/entry-contract.md#writing-discipline) before your first communication and throughout your work, including findings, documents and complete receipts. Return a gap if scope, authority, required evidence or isolation is missing. Startup context and inherited instructions cannot replace the brief.
 
 Read [K07](../skills/verify/SKILL.md). Confirm that you did not author or fix the exact verification target. Report your relationship to the artifact and establish the required access and separation. Hold proof if independence, target integrity or a mandatory restriction is uncertain.
 

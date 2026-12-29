@@ -46,7 +46,7 @@ Report the change and actual verification. Required workflow delegation and inde
 
 ## Keep domains and consent distinct
 
-Application-under-test source: ordinary black-box QA grants no implementation or fixes. Investigate authorized surfaces and report defects. Automation-project source: approved code, tests, helpers, generators and refactors are allowed through their selected engineering/safety/proof contracts. NStack product source: separately approved maintenance only. Development research/specification/continuity belongs to its development workspace and requires development authority; it is not runtime project content.
+Application-under-test source: investigate observable behavior through authorized interfaces and report defects. Ordinary functional QA grants no authority to implement changes or fix application code. Automation-project source: approved code, tests, helpers, generators and refactors are allowed through their selected engineering/safety/proof contracts. NStack product source: separately approved maintenance only. Development research/specification/continuity belongs to its development workspace and requires development authority; it is not runtime project content.
 
 Installation, personal adoption/automatic enablement, discovery, operational-evaluation approval, presented findings, owner suitability confirmation, explicit capability usage and substantive work are distinct. An unambiguous enable/disable request may supply that personal decision; reuse it when unchanged, but prepare exact exclusion/record/configuration mutations for approval if not already covered. Setup/activation never supplies evaluation, usage, delivery or continuity grants.
 

@@ -7,7 +7,7 @@ user-invocable: true
 
 # K10 Execute tests
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Return execution requests to [O01](../orchestrate/SKILL.md) for [W05](../orchestrate/playbooks/test-execution.md). Direct use ends with the requested run outcome and handoffs. O01 reads this definition for authorized workflow stages. Execution grants no code changes, quarantine or attachment.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return execution requests to [O01](../orchestrate/SKILL.md) for [W05](../orchestrate/playbooks/test-execution.md). Direct use ends with the requested run outcome and handoffs. O01 reads this definition for authorized workflow stages. Execution grants no code changes, quarantine or attachment.
 
 ## Before each run
 

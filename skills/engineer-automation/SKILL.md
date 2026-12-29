@@ -7,7 +7,7 @@ user-invocable: true
 
 # K05 Automation engineering
 
-Read the [common entry](../orchestrate/references/entry-contract.md) in full. Return the requested engineering scope to [O01](../orchestrate/SKILL.md). Use [W04](../orchestrate/playbooks/automation-implementation.md) for approved implementation and [W06](../orchestrate/playbooks/failure-investigation.md) for an existing failure or correction. Use [W09](../orchestrate/playbooks/repository-refactoring.md) for explicitly initiated repository refactoring. Direct entry grants no edits, execution or delivery.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read the [common entry](../orchestrate/references/entry-contract.md) in full. Return the requested engineering scope to [O01](../orchestrate/SKILL.md). Use [W04](../orchestrate/playbooks/automation-implementation.md) for approved implementation and [W06](../orchestrate/playbooks/failure-investigation.md) for an existing failure or correction. Use [W09](../orchestrate/playbooks/repository-refactoring.md) for explicitly initiated repository refactoring. Direct entry grants no edits, execution or delivery.
 
 ## Establish the implementation basis
 
@@ -30,9 +30,19 @@ A01 implements under the [standalone brief](../orchestrate/references/delegation
 - Use project-owned setup, isolation, execution and cleanup under B03/B04 and K08–K10. Establish deterministic independent starting state. Preserve valid persistent data and protect other runs. Fail fast on invalid setup. Use bounded observable waits and repeat only operations proven safe.
 - Keep code, generators, runners and configuration usable through ordinary project dependencies. Exclude NStack, plugin caches, personal records and external guidance files from runtime dependencies. Update approved consumers of a shared change and check each one.
 
+## Assess code comments
+
+When creating or modifying automation code, assess relevant comments as you write and review the affected diff. Apply the same criteria in refactoring, correction and review. Trace the code, callers, requirements and relevant history before judging a rationale or suppression.
+
+- Avoid or remove comments that repeat obvious code, mislead, describe temporary history with no lasting value or add noise. Correct stale guidance. Prefer clearer names or structure when a comment explains avoidable complexity and the change is authorized.
+- Preserve necessary business-rule rationale, non-obvious test preconditions, independent expected-result reasoning, test-data ownership, lifecycle and safety constraints, unusual design decisions, public API contracts and relevant limitations.
+- Retain required tooling directives, safety-critical suppressions and legal notices. Check the rule and affected behavior before judging a suppression. Preserve unresolved rationale and report the uncertainty. Flag unsupported or unsafe workarounds for scoped investigation.
+
+Keep edits within the approved task. Report issues outside scope without changing them. Use the existing engineering and independent review paths. Comment assessment grants no broader cleanup, separate reviewer or approval step.
+
 ## Return proof
 
-Work in verifiable units. Check relevant guidance against the actual change. Inspect the actual diff, affected callers and relevant comments. Use sufficient project checks proportionate to complexity, impact and risk. Choose project-specific methods. Require no universal automation unit layer or application-source tests. Prefer a focused failing-then-passing check for a clear inexpensive correction. Dedicated automation tests are optional where justified. Obtain applicable approval for additional mechanisms.
+Work in verifiable units. Check relevant guidance against the actual change. Inspect the actual diff, affected callers and relevant comments. Include the comment assessment in the existing review of the change. Use sufficient project checks proportionate to complexity, impact and risk. Choose project-specific methods. Require no universal automation unit layer or application-source tests. Prefer a focused failing-then-passing check for a clear inexpensive correction. Dedicated automation tests are optional where justified. Obtain applicable approval for additional mechanisms.
 
 Return the exact artifact, changes, guidance application, checks, attempts, limitations and receipt to O01. Use [K07](../verify/SKILL.md) for independent application and automation assessment, generator and control proof and non-author verification. Verify changed and affected behavior and justified regression through W05. O01 audits the actual result and matching surface. Hold unsupported completion and state the missing proof.
 

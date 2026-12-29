@@ -6,14 +6,14 @@ user-invocable: true
 
 # K07 Functional verification
 
-Read [common entry](../orchestrate/references/entry-contract.md), [evidence](../orchestrate/policies/evidence.md) and [delegation](../orchestrate/references/delegation.md). Use the selected workflow, current approved intent, exact artifact and target, authorized proof surfaces and independent verifier. Hold dependent claims where evidence, authority or required mechanisms are missing. Return a bounded verdict and limits to O01.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md), [evidence](../orchestrate/policies/evidence.md) and [delegation](../orchestrate/references/delegation.md). Use the selected workflow, current approved intent, exact artifact and target, authorized proof surfaces and independent verifier. Hold dependent claims where evidence, authority or required mechanisms are missing. Return a bounded verdict and limits to O01.
 
 ## Establish the question
 
 Separate these judgments even when one run informs both.
 
 - **Application correctness.** Establish intended behavior from authoritative requirements, business rules, confirmed owner intent or an independent derivation. Investigate actual behavior directly on the permitted application surface. Existing tests, current behavior and agreement between outputs cannot establish intent.
-- **Automation correctness.** Independently inspect the exact implementation against the approved intent and plan. Establish whether it would distinguish correct behavior from a material defect. A passing run, expected value embedded in a test or author report cannot establish adequacy.
+- **Automation correctness.** Independently inspect the exact implementation against the approved intent and plan. When reviewing an automation diff, apply the [K05 comment criteria](../engineer-automation/SKILL.md#assess-code-comments) and report findings without editing the target. Establish whether it would distinguish correct behavior from a material defect. A passing run, expected value embedded in a test or author report cannot establish adequacy.
 
 Identify the behavior, preconditions, independent expectation, proof method and observable result before testing. Resolve material conflicts or report inconclusive intent. Use the relevant investigation, data, execution and safety owners for dependent paths. Use [K01](../explore/SKILL.md) for full feature exploration. Use [K08](../manage-data/SKILL.md) under B03/B04 for managed data and [W05](../orchestrate/playbooks/test-execution.md) with K10 for authorized runs. If a selected path requires an unavailable owner, stop that portion. Preserve independent inspection and other supported work.
 

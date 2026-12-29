@@ -6,7 +6,7 @@ user-invocable: true
 
 # K09 Select tests
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) for coordination. A direct selection ends with resolved test identities, constraints and gaps. Use [W05](../orchestrate/playbooks/test-execution.md) for execution requests. Selection grants no run, mutation or coverage change.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) for coordination. A direct selection ends with resolved test identities, constraints and gaps. Use [W05](../orchestrate/playbooks/test-execution.md) for execution requests. Selection grants no run, mutation or coverage change.
 
 ## Resolve membership
 

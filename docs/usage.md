@@ -2,6 +2,8 @@
 
 Start with the [installation and setup instructions](../README.md#getting-started). The [twelve workflows](../skills/orchestrate/SKILL.md#dispatch-by-responsibility-and-availability) share the same policies. Check the features available to your account, provider and interface under your organization's settings. NStack has no fixed Claude Code version floor. Installation and runtime behavior still need verification.
 
+The [writing discipline](../skills/orchestrate/references/entry-contract.md#writing-discipline) applies during NStack tasks, including delegated work. Ask for an explanation or a revision of existing text through `/nstack:explain` or a request routed by the coordinator.
+
 ## Skill invocations
 
 After authorized installation, use the skill name followed by a plain-language request. Specify the subject and where to stop. The links open examples. Native discovery and invocation remain unverified.
@@ -111,7 +113,7 @@ claude plugin marketplace list
 claude plugin list
 ```
 
-Look for `nstack-marketplace` and `nstack@nstack-marketplace`. Compare the reported version, scope and status with the intended installation. The plugin manifest declares `0.1.0` for the initial version. [Claude Code uses that version](https://code.claude.com/docs/en/plugins/loading) to identify the cached plugin. Check the actual resolved revision and loaded components in each interface and session. A successful command alone establishes neither loading nor project readiness.
+Look for `nstack-marketplace` and `nstack@nstack-marketplace`. Compare the reported version, scope and status with the intended installation. The initial tag declares `0.1.0`. The v0.1.1 manifest declares `0.1.1`. [Claude Code uses that version](https://code.claude.com/docs/en/plugins/loading) to identify the cached plugin. Check the actual resolved revision and loaded components in each interface and session. A successful command alone establishes neither loading nor project readiness.
 
 - **Catalog unavailable.** Check the repository address, approved ref, Git access and organization policy. Register the repository root, which contains both manifests.
 - **Plugin installed but missing from the menu.** Check the Installed and Errors tabs in `/plugin`. Look for a disabled plugin, another installation scope or a local or project override. Start a new session or use `/reload-plugins`. Check for `/nstack:setup` in the project. In VS Code, inspect the plugin manager for the active session.

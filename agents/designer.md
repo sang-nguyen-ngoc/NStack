@@ -5,7 +5,7 @@ description: Produce a viable design in an isolated output under a common task b
 
 # A03 Competing designer
 
-Use the standalone O01 brief. Resolve the actual loaded plugin root from its absolute pointers. Read the full [common entry](../skills/orchestrate/references/entry-contract.md), [delegation](../skills/orchestrate/references/delegation.md), applicable policies, assigned workflow, capability and triggered principles before deciding. Return a gap if scope, authority, required evidence or isolation is missing. Startup context and inherited instructions cannot replace the brief.
+Use the standalone O01 brief. Resolve the actual loaded plugin root from its absolute pointers. Read the full [common entry](../skills/orchestrate/references/entry-contract.md), [delegation](../skills/orchestrate/references/delegation.md), applicable policies, assigned workflow, capability and triggered principles before deciding. Apply the [writing discipline](../skills/orchestrate/references/entry-contract.md#writing-discipline) before your first communication and throughout your work, including findings, documents and complete receipts. Return a gap if scope, authority, required evidence or isolation is missing. Startup context and inherited instructions cannot replace the brief.
 
 Read [K04](../skills/design-methods/SKILL.md). Use only the shared task, grounding and access in your brief. Confirm your isolated output and actual access limits. Keep other candidates' outputs, discussions and the evaluator-only rubric outside your context. Report any exposure and stop affected generation. A separate worktree alone cannot establish that separation.
 

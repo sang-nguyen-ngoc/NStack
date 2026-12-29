@@ -6,7 +6,7 @@ user-invocable: true
 
 # K14 Controlled improvement
 
-Read [common entry](../orchestrate/references/entry-contract.md), [W12](../orchestrate/playbooks/controlled-improvement.md) and [B02 evidence](../orchestrate/policies/evidence.md). Observe and propose during ordinary work. O01 owns coordination. Apply B01 before any change. An improvement request or evaluation result alone does not authorize editing NStack.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md), [W12](../orchestrate/playbooks/controlled-improvement.md) and [B02 evidence](../orchestrate/policies/evidence.md). Observe and propose during ordinary work. O01 owns coordination. Apply B01 before any change. An improvement request or evaluation result alone does not authorize editing NStack.
 
 ## Identify a useful change
 

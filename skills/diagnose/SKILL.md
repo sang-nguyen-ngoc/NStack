@@ -6,7 +6,7 @@ user-invocable: true
 
 # K06 Failure diagnosis
 
-Read the [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) and [W06](../orchestrate/playbooks/failure-investigation.md) for existing failures, including setup failures and failures outside the implementation scope. A diagnosis request ends with findings and proposed action. Restrict read-only diagnosis to permitted observations and preserved evidence. It grants no repair, application-source change or submission.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read the [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) and [W06](../orchestrate/playbooks/failure-investigation.md) for existing failures, including setup failures and failures outside the implementation scope. A diagnosis request ends with findings and proposed action. Restrict read-only diagnosis to permitted observations and preserved evidence. It grants no repair, application-source change or submission.
 
 ## Establish the failure
 

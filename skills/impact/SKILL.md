@@ -6,7 +6,7 @@ user-invocable: true
 
 # K02 Impact analysis
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the impact question to [O01](../orchestrate/SKILL.md) for [W02](../orchestrate/playbooks/impact-analysis.md). Direct use ends with the requested analysis. Apply the same readiness, principle, delegation and proof rules in either route.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the impact question to [O01](../orchestrate/SKILL.md) for [W02](../orchestrate/playbooks/impact-analysis.md). Direct use ends with the requested analysis. Apply the same readiness, principle, delegation and proof rules in either route.
 
 ## Trace the change
 

@@ -6,7 +6,7 @@ user-invocable: true
 
 # K04 Design methods
 
-Read [common entry](../orchestrate/references/entry-contract.md) and [delegation](../orchestrate/references/delegation.md). O01 owns coordination, actual assignment and final audit. Use the selected workflow's required methods. Return a bounded design, comparison, coverage result or critique. Implementation, evaluation and changes require their own scope and authority.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) and [delegation](../orchestrate/references/delegation.md). O01 owns coordination, actual assignment and final audit. Use the selected workflow's required methods. Return a bounded design, comparison, coverage result or critique. Implementation, evaluation and changes require their own scope and authority.
 
 ## Frame the decision
 

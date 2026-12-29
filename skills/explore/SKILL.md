@@ -6,7 +6,7 @@ user-invocable: true
 
 # K01 Feature exploration
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the exploration need to [O01](../orchestrate/SKILL.md) for [W01](../orchestrate/playbooks/feature-exploration.md). Direct use ends at the requested inquiry. Apply the same readiness, principle, delegation and proof rules in either route.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the exploration need to [O01](../orchestrate/SKILL.md) for [W01](../orchestrate/playbooks/feature-exploration.md). Direct use ends at the requested inquiry. Apply the same readiness, principle, delegation and proof rules in either route.
 
 ## Establish intent
 

@@ -7,7 +7,7 @@ user-invocable: true
 
 # K08 Manage test data
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) for coordination. Apply [B03](../orchestrate/policies/data-safety.md) and [B04](../orchestrate/policies/execution-safety.md) before discovery or effects. Direct use stops at the requested state check or authorized lifecycle operation. For a workflow stage O01 reads this definition under the current grant. A data request grants no test run or code change.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) for coordination. Apply [B03](../orchestrate/policies/data-safety.md) and [B04](../orchestrate/policies/execution-safety.md) before discovery or effects. Direct use stops at the requested state check or authorized lifecycle operation. For a workflow stage O01 reads this definition under the current grant. A data request grants no test run or code change.
 
 ## Verify prerequisites
 

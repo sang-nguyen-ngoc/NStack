@@ -6,7 +6,7 @@ user-invocable: true
 
 # K12 Execution reporting
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the requested endpoint to [O01](../orchestrate/SKILL.md) for [W08](../orchestrate/playbooks/execution-reporting.md). Use available evidence for reporting alone. A report request grants no new investigation, execution or external action.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the requested endpoint to [O01](../orchestrate/SKILL.md) for [W08](../orchestrate/playbooks/execution-reporting.md). Use available evidence for reporting alone. A report request grants no new investigation, execution or external action.
 
 ## Reconcile the run
 
@@ -20,7 +20,7 @@ Count each unique test once within the stated scope. Explain identity, grouping,
 
 ## Prepare the report
 
-Use the project format or [execution report prompts](../../templates/execution-report.md). Start with the actual scope, conditions, results and limits. Use a concise table when comparing groups or attempts. Link detailed failures to scenarios, independent expectations, actual effects, diagnostics, investigation, causal confidence and recommended next actions.
+Use the project format or [execution report prompts](../../templates/execution-report.md). Apply the writing discipline to the draft. Preserve project fields, actual results, uncertainty and original evidence. Start with the actual scope, conditions, results and limits. Use a concise table when comparing groups or attempts. Link detailed failures to scenarios, independent expectations, actual effects, diagnostics, investigation, causal confidence and recommended next actions.
 
 Use K06 and W06 findings to distinguish confirmed defects, suspected causes, data or environment problems, infrastructure limits and unresolved risks. Identify changes, verification evidence and remaining obligations. Separate observations, conclusions and recommendations.
 

@@ -6,7 +6,7 @@ user-invocable: true
 
 # K03 Automation eligibility and scenario planning
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Return planning needs to [O01](../orchestrate/SKILL.md) for [W03](../orchestrate/playbooks/test-planning.md). Direct use ends at the requested recommendation or plan. Apply the same readiness, principle, delegation and proof rules in either route.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return planning needs to [O01](../orchestrate/SKILL.md) for [W03](../orchestrate/playbooks/test-planning.md). Direct use ends at the requested recommendation or plan. Apply the same readiness, principle, delegation and proof rules in either route.
 
 ## Decide what to automate
 

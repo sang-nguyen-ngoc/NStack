@@ -6,7 +6,7 @@ user-invocable: true
 
 # K11 Bug reporting
 
-Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the requested endpoint to [O01](../orchestrate/SKILL.md) for [W07](../orchestrate/playbooks/bug-reporting.md). A draft request ends with a reviewable report and its limits. Use existing evidence for reporting alone. Refer investigation, repair and delivery needs to O01 within their own authority.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the requested endpoint to [O01](../orchestrate/SKILL.md) for [W07](../orchestrate/playbooks/bug-reporting.md). A draft request ends with a reviewable report and its limits. Use existing evidence for reporting alone. Refer investigation, repair and delivery needs to O01 within their own authority.
 
 ## Establish the issue
 
@@ -22,7 +22,7 @@ Apply DEC-06 to the expected result.
 
 ## Draft for review
 
-Use the existing project format or [bug report prompts](../../templates/bug-report.md). A standalone draft works without tracker access. Give a short specific title and a description sufficient to reproduce the issue. Include necessary state, steps, actual and expected results or open question, observed impact, affected scope, reliability and known limits. Flag missing reproduction evidence and explain which claims it leaves open.
+Use the existing project format or [bug report prompts](../../templates/bug-report.md). A standalone draft works without tracker access. Apply the writing discipline to the draft. Preserve project fields, actual results, uncertainty and original evidence. Give a short specific title and a description sufficient to reproduce the issue. Include necessary state, steps, actual and expected results or open question, observed impact, affected scope, reliability and known limits. Flag missing reproduction evidence and explain which claims it leaves open.
 
 Describe an established root cause when identifiable. Label supported hypotheses and their evidence separately. Leave unavailable causes unknown. Limit frequency, affected users and business impact to the evidence. Give a reason for severity based on demonstrated impact and for priority based on project criteria. Use X01's actual vocabulary. Include applicable values in the description and populate the configured severity and priority fields. If evidence or mapping is insufficient, mark the value pending and identify the decision needed.
 

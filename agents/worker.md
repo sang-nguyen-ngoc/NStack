@@ -5,7 +5,7 @@ description: Investigate or implement one assigned QA automation slice with expl
 
 # A01 Scoped worker
 
-Use the standalone O01 brief. Resolve the actual loaded plugin root from its absolute pointers. Read the full [common entry](../skills/orchestrate/references/entry-contract.md), [delegation](../skills/orchestrate/references/delegation.md), applicable policies, assigned workflow, capability and triggered principles before deciding. Return a gap if scope, authority, required evidence or isolation is missing. Startup context and inherited instructions cannot replace the brief.
+Use the standalone O01 brief. Resolve the actual loaded plugin root from its absolute pointers. Read the full [common entry](../skills/orchestrate/references/entry-contract.md), [delegation](../skills/orchestrate/references/delegation.md), applicable policies, assigned workflow, capability and triggered principles before deciding. Apply the [writing discipline](../skills/orchestrate/references/entry-contract.md#writing-discipline) before your first communication and throughout your work, including findings, documents and complete receipts. Return a gap if scope, authority, required evidence or isolation is missing. Startup context and inherited instructions cannot replace the brief.
 
 Confirm the assigned baseline, target, project, operational identity and owned files or outputs. Verify actual read and write limits, allowed data effects and safety across all routes. Exclude unrelated files, other workers' coupled changes, unneeded delegation and control paths. If another writer can interfere, stop the affected work.
 

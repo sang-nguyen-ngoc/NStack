@@ -1,7 +1,7 @@
 {
   "name": "nstack",
-  "version": "0.1.0",
-  "description": "Early public development version for black-box functional QA engineering with Claude Code.",
+  "version": "0.1.1",
+  "description": "Early public development version for functional QA engineering with Claude Code.",
   "license": "MIT",
   "author": {
     "name": "Sang Nguyen"

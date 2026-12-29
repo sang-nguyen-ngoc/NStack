@@ -2,7 +2,7 @@
 
 NStack adapts Pstack from [Cursor plugins](https://github.com/cursor/plugins/tree/6e5454d3122958dd6a90e7299668a37cf2440ec3/pstack), commit `6e5454d3122958dd6a90e7299668a37cf2440ec3`, Pstack `0.15.51`. Source identities below are SHA-256 of the complete pinned local files, not a claim about a mutable remote branch. Source was read as reference material; no upstream generator, workflow or installation was executed.
 
-[LICENSE.upstream](../LICENSE.upstream) is a byte-for-byte copy of the pinned Pstack MIT license, Copyright (c) 2026 Lauren Tan. [NOTICE](../NOTICE.md) records adaptation. Product-wide terms, initial version and release policy remain owner decisions before release-bearing distribution; no legal-compliance certification is asserted.
+[LICENSE.upstream](../LICENSE.upstream) is a byte-for-byte copy of the pinned Pstack MIT license, Copyright (c) 2026 Lauren Tan. [NOTICE](../NOTICE.md) records adaptation. The original notice records the private development period. The product [MIT license](../LICENSE) and manifest identify the current terms and version.
 
 ## Examined definition identities
 
@@ -132,13 +132,20 @@ NStack adapts Pstack from [Cursor plugins](https://github.com/cursor/plugins/tre
 ## Refactoring, reconciliation and maintenance
 
 - W09 adapts C006 and C042 for design alternatives, delegated migration and intended equivalence before rationalization. C015 informs large work through K04. The owner controls significant changes and material coverage decisions.
-- W10 adapts C022 and S15 for feature evidence readers and one live exploration owner. Replace product-source and automatic PR assumptions with permitted black-box evidence and explicit approval. Both workflows use the C049 replacement through O01.
+- W10 adapts C022 and S15 for feature evidence readers and one live exploration owner. Use evidence from authorized application interfaces and require explicit approval instead of assuming source access or automatic PR delivery. Both workflows use the C049 replacement through O01.
 - K14 maintenance connects the approved source, adaptations, callers, release identity and state compatibility. C086 informs the cumulative writing review. External technical guidance remains independently maintained and optional unless the project requires it. No external definition is bundled or invoked by discovery.
 
 ## Native packaging precedent and current documentation
 
 Pinned generated Claude manifest and repository marketplace were examined as historical native-packaging precedent, not adopted schema bytes or a second generated product tree. NStack maintains one direct native source root, identity `nstack`, catalog `nstack-marketplace`, source `./`, conventional skill discovery. The Pstack license is preserved independently of manifest fields.
 
-Official rolling documentation inspected 2026-12-27: [manifest](https://code.claude.com/docs/en/plugins/manifest-reference), [marketplace](https://code.claude.com/docs/en/plugins/marketplace-reference) and [skills](https://code.claude.com/docs/en/skills). They document optional version, required name/catalog identity fields, relative-root sources and invocation controls. The PH1 review used this documentation for source checks. Missing version can produce a native validation warning and is intentionally retained pending owner release decisions.
+Official rolling documentation inspected 2026-12-27: [manifest](https://code.claude.com/docs/en/plugins/manifest-reference), [marketplace](https://code.claude.com/docs/en/plugins/marketplace-reference) and [skills](https://code.claude.com/docs/en/skills). They document optional version, required name/catalog identity fields, relative-root sources and invocation controls. The PH1 review used this documentation for source checks. The PH1 manifest omitted the version pending owner release decisions. The public manifest now includes it.
 
 The 2026-12-28 documentation review covered [skills](https://code.claude.com/docs/en/skills), [subagents](https://code.claude.com/docs/en/sub-agents) and [hooks](https://code.claude.com/docs/en/hooks). Native discovery, execution, delivery and enforcement remain unverified. Product policies resolve from the installed root.
+
+
+## v0.1.1 writing and comment discipline
+
+The amendment starts from NStack v0.1.0 at `ea9266c551e8fc8a19aae2ef4cc479fb8b290200`. The [common entry contract](../skills/orchestrate/references/entry-contract.md#writing-discipline) adapts C086 and C084 for all NStack-controlled writing. O01 uses C049's prose trigger and the [poteto-mode worker instructions](https://github.com/cursor/plugins/blob/6e5454d3122958dd6a90e7299668a37cf2440ec3/pstack/skills/poteto-mode/worker.md#L1-L11) for explicit delegation. The complete pinned worker file has SHA-256 `42907fbc5f032e2e998a5f54a368b29e161be2f9e0a1b19d1b5cee4bf279a7f2`. Each role reads the contract through its standalone brief. Project formats and required evidence take precedence over personal style rules. K15 owns requested revision.
+
+[K05](../skills/engineer-automation/SKILL.md#assess-code-comments) adapts C024 and C001 for scoped automation changes and review. Retain necessary test rationale and safety constraints, including unresolved explanations. Existing engineering and independent review roles assess the diff. The dedicated reviewer, deletion on doubt and automatic cleanup are excluded.

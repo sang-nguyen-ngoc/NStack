@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # K13 Session continuity
 
-Read [common entry](../orchestrate/references/entry-contract.md), [B06](../orchestrate/policies/continuity.md), [X01 personal state](../orchestrate/references/personal-state.md) and [B02](../orchestrate/policies/evidence.md). Use current scope and actual evidence. Apply B06 monitoring and owner control throughout. Prefer sufficient native capabilities while keeping durable project-local records independent of session resumption.
+Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md), [B06](../orchestrate/policies/continuity.md), [X01 personal state](../orchestrate/references/personal-state.md) and [B02](../orchestrate/policies/evidence.md). Use current scope and actual evidence. Apply B06 monitoring and owner control throughout. Prefer sufficient native capabilities while keeping durable project-local records independent of session resumption.
 
 ## Select the requested endpoint
 
@@ -22,6 +22,8 @@ Reach the W11 stopping boundary. Account for workers and active effects. Use the
 Resolve the current personal partition and approved discovery pointer. Default to `continuity/handover.md` under that partition. Accept an approved alternative only within the associated project. Verify access, ownership, exclusion or non-Git safeguards, continuing validity and actual writer coordination before the update. Obtain any missing record or exclusion authority. Do not change tracked guidance or shared configuration to add pointers.
 
 Use one accountable writer and disjoint worker notes. Protect the entire check through commit interval. Preserve newer facts, unrelated records and a prior readable version. Where supported, use a same-directory temporary save and safe replacement under the established coordination mechanism. Reconcile conflicts and failures. Read back the saved content and verify identity, discovery and evidence availability. A successful rename or readback cannot alone prove safe coordination. Hold unsafe persistence. Report an unsaved summary and limitations where useful. Never claim recoverability without durable proof.
+
+Apply the writing discipline to handovers, pickup briefs and recall answers. Preserve original records and evidence. Identify what was confirmed, what remains uncertain and where work stopped.
 
 ## Reconcile pickup or interruption
 

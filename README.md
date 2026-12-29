@@ -6,7 +6,9 @@ Suppose a customer can request a partial refund. Which balance should change? Ho
 
 NStack adapts engineering practices from [Pstack](https://github.com/cursor/plugins/tree/6e5454d3122958dd6a90e7299668a37cf2440ec3/pstack) for QA. One coordinator routes requests, gives delegates bounded assignments and requires independent verification of automation changes. Your project keeps its own tests, tools and configuration. They must work without NStack.
 
-**Status.** NStack v0.1.0 is an early public development version for practical assessment. Implementation is complete. Formal structural validation and functional evaluation are pending. Installation, integration and runtime compatibility remain unverified. The instructions below describe the intended workflow.
+**What changed in v0.1.1.** NStack applies one writing standard to its replies, progress updates, documentation, reports and delegated work. Automation reviews flag redundant or misleading comments and preserve the reasoning behind business rules, test expectations and safety constraints. Use `/nstack:explain` when you want an explanation or a revision of existing text.
+
+**Status.** NStack is an early public development project. Formal structural validation and functional evaluation are pending. Installation, integration and runtime compatibility remain unverified. The instructions below describe the intended workflow.
 
 ## Getting started
 
@@ -86,4 +88,4 @@ NStack focuses on functional correctness. Screenshots can help diagnose failures
 
 The [MIT license](LICENSE) covers NStack contributions that Sang Nguyen has authority to license. The adapted Pstack material retains its [upstream MIT license](LICENSE.upstream) and copyright notice for Lauren Tan. Keep both licenses with distributed copies.
 
-The original [attribution notice](NOTICE.md) and [provenance record](docs/provenance.md) describe the private development period before v0.1.0. They preserve the source history and attribution for this public version.
+The original [attribution notice](NOTICE.md) records the private development period before v0.1.0. The [provenance record](docs/provenance.md) traces the adaptations through v0.1.1.

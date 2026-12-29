@@ -1,13 +1,13 @@
 ---
 name: orchestrate
-description: Coordinate scoped black-box functional QA engineering, personal readiness and bounded task outcomes through NStack policies.
+description: Coordinate functional QA for observable application behavior, assess personal readiness and keep work within the approved scope under NStack policies.
 disable-model-invocation: true
 user-invocable: true
 ---
 
 # O01 NStack orchestration
 
-Resolve and read the complete [common entry contract](references/entry-contract.md) before coordinating the requested task. This is the single coordinator; workflows are local playbooks, policies have canonical owners, capabilities return bounded results. Native invocation is not general operational authority. Do not launch a general execution engine or infer a task from activation.
+Before your first response, read and apply the [writing discipline](references/entry-contract.md#writing-discipline). Resolve and read the complete [common entry contract](references/entry-contract.md) before coordinating the requested task. This is the single coordinator; workflows are local playbooks, policies have canonical owners, capabilities return bounded results. Native invocation is not general operational authority. Do not launch a general execution engine or infer a task from activation.
 
 ## Establish the requested endpoint
 
@@ -22,7 +22,7 @@ Paths below are relative to this skill directory unless prefixed `skills/`, whic
 | Intent | Canonical owner/path | Scope and limits |
 | --- | --- | --- |
 | Initial/incremental setup, preferences, adoption/disablement proposal | `skills/setup/SKILL.md` backed by B01/B05/X01 and this O01 | Use setup for readiness. Actual mutation or evaluation requires current authority and sufficient mechanisms. |
-| Explain/restatement/how/why/teach/catch-up | `skills/explain/SKILL.md` (K15) | Bounded answer. Specialized investigation or proof requires its own scope. |
+| Explain/restatement/how/why/teach/catch-up, prompt refinement or requested prose revision | `skills/explain/SKILL.md` (K15) | Bounded answer. Specialized investigation or proof requires its own scope. |
 | Requirement/feature exploration | `playbooks/feature-exploration.md` (W01), `skills/explore/SKILL.md` (K01) | Use W01 for independent investigation. Use K08 for managed state. Hold missing proof or unsafe operations. |
 | Cross-feature impact | `playbooks/impact-analysis.md` (W02), `skills/impact/SKILL.md` (K02) | Use W02 for proportional impact and regression proposals. K09 owns concrete selection. |
 | Eligibility/scenario planning | `playbooks/test-planning.md` (W03), `skills/plan-tests/SKILL.md` (K03) | Use W03 for scenario review and affected approval. W04 owns implementation. |
@@ -53,7 +53,7 @@ For managed state in W01 or proof, read K08, B03 and B04. Separate state checks 
 
 Use W04 for approved scenario implementation. For an existing failure use W06 even outside the current change. Keep the requested endpoint explicit. Coordinate primary reproduction and post-correction proof. Delegate substantive implementation and corrective work. Preserve the original failure across handoffs and check any consumed rerun allowance before repetition.
 
-Before dependent design, diagnosis, correction or verification, apply [X01 guidance](references/project-context.md#external-technical-guidance) and B05 for the primary and each relying role. Carry applicable constraints and permitted source pointers in the standalone brief. Reassess changed scope, references and context. Audit the actual choice and evidence through K07. Hold only affected obligations when discovery is incomplete. Preserve private sources under B02.
+Before dependent design, diagnosis, correction or verification, apply [X01 guidance](references/project-context.md#external-technical-guidance) and B05 for the primary and each relying role. Carry applicable constraints and permitted source pointers in the standalone brief. For automation code, use [K05 comment criteria](../engineer-automation/SKILL.md#assess-code-comments) when reviewing the affected diff. Reassess changed scope, references and context. Audit the actual choice and evidence through K07. Hold only affected obligations when discovery is incomplete. Preserve private sources under B02.
 
 ## Coordinate refactoring and coverage
 
@@ -61,7 +61,7 @@ Use W09 for explicitly initiated structural work. Pin intended behavior and cove
 
 ## Coordinate reporting and delivery
 
-Route suspicious behavior, defect evidence and issue actions through W07 and K11. Route actual run records through W08 and K12. Reuse the handoff evidence. For reporting alone, identify missing proof without starting another workflow. Read triggered principles in full, record changed-decision receipts and use standalone briefs for applicable assignments. Audit actual sources, claims and receipts. Hold unsupported conclusions. A local draft needs no tracker. Return the actual method, source identities, status, confidence, attempts, missing coverage, holds and owner decisions.
+Route suspicious behavior, defect evidence and issue actions through W07 and K11. Route actual run records through W08 and K12. Reuse the handoff evidence. For reporting alone, identify missing proof without starting another workflow. Read triggered principles in full, record changed-decision receipts and use standalone briefs for applicable assignments. Audit actual sources, claims and receipts. Check the draft against the writing discipline and the applicable report contract. Hold unsupported conclusions. A local draft needs no tracker. Return the actual method, source identities, status, confidence, attempts, missing coverage, holds and owner decisions.
 
 For each requested external action use the following checks with the responsible capability.
 

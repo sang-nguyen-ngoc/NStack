@@ -2,6 +2,8 @@
 
 Use this guide to locate the maintained source and review an approved change. [K14](../skills/improve/SKILL.md) and [W12](../skills/orchestrate/playbooks/controlled-improvement.md) own the improvement process. A proposal may end with a decision request. Obtain explicit owner approval before changing NStack. Ordinary project work, including refactoring and coverage reconciliation, grants no product maintenance authority.
 
+The [common entry contract](../skills/orchestrate/references/entry-contract.md#writing-discipline) owns runtime writing guidance. [K05](../skills/engineer-automation/SKILL.md#assess-code-comments) owns automation comment criteria. Check their callers and preserve the separate K15 revision operation when changing either contract.
+
 ## Locate the owner
 
 Start at the standalone plugin root. Use the [O01 dispatch table](../skills/orchestrate/SKILL.md#dispatch-by-responsibility-and-availability) for the twelve playbooks in `skills/orchestrate/playbooks/` and capability definitions in `skills/<name>/SKILL.md`. O01 coordinates. The thin [setup entry](../skills/setup/SKILL.md) uses the [common entry](../skills/orchestrate/references/entry-contract.md). The [principle index](../skills/orchestrate/references/entry-contract.md#principle-index) locates all 24 contextual definitions. Use the [delegation protocol](../skills/orchestrate/references/delegation.md) and actual role files in `agents/`.

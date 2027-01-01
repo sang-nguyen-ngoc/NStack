@@ -8,7 +8,16 @@ NStack adapts engineering practices from [Pstack](https://github.com/cursor/plug
 
 **What changed in v0.1.1.** NStack applies one writing standard to its replies, progress updates, documentation, reports and delegated work. Automation reviews flag redundant or misleading comments and preserve the reasoning behind business rules, test expectations and safety constraints. Use `/nstack:explain` when you want an explanation or a revision of existing text.
 
-**Status.** NStack is an early public development project. Formal structural validation and functional evaluation are pending. Installation, integration and runtime compatibility remain unverified. The instructions below describe the intended workflow.
+## What changed in v0.2.0
+
+- NStack loads instructions and references when their conditions apply. The coordinator scales the work to the requested outcome and delegates when a task needs a distinct contribution or independent proof.
+- A shared authority policy governs each actor, action and effect. A scoped grant can let the coordinator implement a bounded change directly when the behavior is settled, ownership is exclusive and independent verification is feasible.
+- Independent verification requires a documented disposition for material contrary evidence. A valid counterexample fails the claim. An unresolved decisive counterexample blocks acceptance.
+- Project continuity records support explicit handover and recovery. Diagnostic reports link conclusions to the original attempts, evidence and unresolved questions.
+- Four orchestration playbooks now route directly to the bug reporting, execution reporting, continuity and controlled improvement skills.
+- The redundant `SubagentStart` hook has been removed. Delegates receive standalone briefs and role instructions. `SessionStart` remains available for project recovery.
+
+Independent static verification of the implementation passed with zero findings. The owner will assess runtime behavior through practical use.
 
 ## Getting started
 
@@ -28,10 +37,10 @@ claude plugin install nstack@nstack-marketplace --scope user
 claude plugin list
 ```
 
-To install the exact v0.1.0 source, replace the first command with the following command. Verify the tag's commit before installing.
+To install the exact v0.2.0 source, replace the first command with the following command. Verify the tag's commit before installing.
 
 ```powershell
-claude plugin marketplace add sang-nguyen-ngoc/NStack#v0.1.0
+claude plugin marketplace add sang-nguyen-ngoc/NStack#v0.2.0
 ```
 
 Marketplace registration adds the catalog. Installation makes the plugin available to your account across projects on this machine. Project or local settings can override user settings. Installation alone grants no project access, enables no personal project state and authorizes no QA actions.
@@ -90,4 +99,4 @@ NStack focuses on functional correctness. Screenshots can help diagnose failures
 
 The [MIT license](LICENSE) covers NStack contributions that Sang Nguyen has authority to license. The adapted Pstack material retains its [upstream MIT license](LICENSE.upstream) and copyright notice for Lauren Tan. Keep both licenses with distributed copies.
 
-The original [attribution notice](NOTICE.md) records the private development period before v0.1.0. The [provenance record](docs/provenance.md) traces the adaptations through v0.1.1.
+The original [attribution notice](NOTICE.md) records the private development period before v0.1.0. The [provenance record](docs/provenance.md) traces the adaptations through v0.2.0.

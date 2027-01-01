@@ -10,4 +10,4 @@ Trace reads, writes, lifetimes and consumers. Identify the owner of each fact an
 
 Sequence necessary shared checks and project foundations before dependent logic. Identify obsolete paths for authorized retirement. Give design the ownership map and evidence that the proposed boundaries cover real callers. Leave storage, language and synchronization choices to the approved project design.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

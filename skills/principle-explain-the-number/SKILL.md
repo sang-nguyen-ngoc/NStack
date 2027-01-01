@@ -10,4 +10,4 @@ Before measuring, state the decision, workload, result that would change it and 
 
 For a performance claim, use permitted run evidence such as counters or profiles to identify what limits further improvement. For an evaluation, check task completion, representative cases and whether differences persist across applicable trials and models. If variation exceeds the effect or a confound remains, report uncertainty. Give the decision maker the observed limiter or mark it unknown. Never infer a benefit from code inspection alone.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

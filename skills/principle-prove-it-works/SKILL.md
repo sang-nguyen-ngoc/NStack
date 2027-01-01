@@ -10,4 +10,4 @@ Match each claim to the current artifact, target, preconditions and independent 
 
 Prefer a reproducible comparison with reviewable evidence. Compilation, timestamps, cached output and self-report cannot establish behavior. Preserve mandatory non-author assessment. Report what was observed, what remains untested and why. Hold unsupported claims when direct proof is unavailable.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

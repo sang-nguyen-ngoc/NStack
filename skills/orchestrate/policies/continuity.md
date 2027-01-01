@@ -1,6 +1,6 @@
 # B06 Continuity and recovery policy
 
-## Context monitoring
+## Monitoring
 
 At startup or applicable explicit entry, assess both reliable measurement of current context usage and reliable delivery of notifications to the operating agent. If either is unavailable, disclose the limitation and request active owner monitoring. Never invent token counts or infer usage solely from model capacity or a context percentage.
 
@@ -21,8 +21,14 @@ Use applicable approved thresholds from X01. Record the signal, delivery evidenc
 
 Use [X01 personal state](../references/personal-state.md) for current association, authorized local discovery, privacy, ownership, exclusion and non-Git transition. Use [B02 evidence](evidence.md) for provenance, pending effects, retention and consequential writes. Require safe coordination across all writers through commit. A durable record alone cannot prevent lost updates. If safe storage, exclusion or access is uncertain, hold affected writes and automatic reliance. Preserve existing state. Continue supported in-context work when durability is unnecessary.
 
-Before consequential operations preserve necessary pending action evidence under the current grant. Update it with actual outcomes. This is routine evidence work. Only explicit owner authorization or invocation starts [W11](../playbooks/session-continuity.md) handover or pickup. [K13](../../continuity/SKILL.md) handles bounded recall and recovery. Startup, resume and compaction can identify incomplete work. They cannot start a workflow, renew grants or repeat effects.
+## Pending effects
 
-Classify each inherited claim independently. Mark known facts with current observation and evidence. Label inferred facts with their basis. Identify stale, invalidated, incomplete, unresolved and unknown items. Separate historical claims from revalidated evidence. Check actual records, project artifacts, workers, processes, data, runs, cleanup and external outcomes before reliance. Retain unresolved effects and their holds until reconciled. Reuse valid evidence. Recheck only affected claims after changes.
+Before a consequential local or external operation whose interruption could leave an uncertain effect, the acting role applies B06 through the action boundary. In the [existing result](../SKILL.md#reconciled-result) identify the actor, action or attempt, target, intended effect, applicable grant and limits, pending state and the observation needed to reconcile it. Include an available correlation key or locator where needed to distinguish duplicates. B02 governs evidence, safe writers, privacy and authorized retention. Update with actual outcome and evidence. Distinguish prepared, approved, attempted, confirmed, failed and unknown. A lost response can follow a completed write.
+
+An ordinary warning needs no persistent checkpoint. Require durable preservation only when recovery, retention or proof needs it. Verify permitted storage, access, exclusion and writer coordination. If the necessary information cannot survive through a compliant route, hold the dependent operation before starting. For an interruption, X01 and K13 use the same result to inspect actual state, surviving work, exposures, duplicates and cleanup. Verify external identity, content and status by authorized readback. Keep unknown effects open before retry or independently authorized compensation. Preserve explicit handover and pickup control.
+
+For a required checkpoint use project-owned evidence and existing decision sources. Verify identity, version and provenance. Preserve decisive original failures and results where later recovery requires them. Use verified locators for the same findings. If required preservation fails, report the unsaved boundary and hold recoverability or dependent action. A lost witness cannot be replaced by a remembered verdict. A valid bounded in-context answer remains possible when durability is unnecessary.
+
+Only explicit owner authorization or invocation starts [K13](../../continuity/SKILL.md) handover or pickup. Startup, resume and compaction can identify incomplete work. They cannot start a workflow, renew grants or repeat effects. Use [X01 recovery](../references/project-context.md#recovery-and-reassessment) for current facts.
 
 A saved handover establishes a recoverable checkpoint only when the required record and evidence are available. A pickup establishes a current-state brief. Neither establishes completion of the original task. Native history supplements durable state and cannot undo remote effects or guarantee recovery after abrupt loss.

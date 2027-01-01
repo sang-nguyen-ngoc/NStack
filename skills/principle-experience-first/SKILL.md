@@ -10,4 +10,4 @@ Identify the affected user journey, the owner making a coverage decision and the
 
 Keep required scenarios, material variants and negative paths. Reduce friction without cutting meaningful coverage to reach a smaller count. Explain the trade-off to planning or engineering using the observed impact. Route visual judgment to human review.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

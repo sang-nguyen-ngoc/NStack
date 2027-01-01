@@ -10,4 +10,4 @@ When existing practice gives no clear answer, describe the intended outcome, con
 
 Use design methods for required independent candidates and evaluation. For a choice involving human experience, seek authorized human feedback. Preserve the distinction between functional automation and human visual judgment. If access or scope precludes a comparison, report the missing evidence and hold mandatory selection. Prototyping requires its own applicable authority.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

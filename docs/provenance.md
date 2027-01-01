@@ -149,3 +149,16 @@ The 2026-12-28 documentation review covered [skills](https://code.claude.com/doc
 The amendment starts from NStack v0.1.0 at `ea9266c551e8fc8a19aae2ef4cc479fb8b290200`. The [common entry contract](../skills/orchestrate/references/entry-contract.md#writing-discipline) adapts C086 and C084 for all NStack-controlled writing. O01 uses C049's prose trigger and the [poteto-mode worker instructions](https://github.com/cursor/plugins/blob/6e5454d3122958dd6a90e7299668a37cf2440ec3/pstack/skills/poteto-mode/worker.md#L1-L11) for explicit delegation. The complete pinned worker file has SHA-256 `42907fbc5f032e2e998a5f54a368b29e161be2f9e0a1b19d1b5cee4bf279a7f2`. Each role reads the contract through its standalone brief. Project formats and required evidence take precedence over personal style rules. K15 owns requested revision.
 
 [K05](../skills/engineer-automation/SKILL.md#assess-code-comments) adapts C024 and C001 for scoped automation changes and review. Retain necessary test rationale and safety constraints, including unresolved explanations. Existing engineering and independent review roles assess the diff. The dedicated reviewer, deletion on doubt and automatic cleanup are excluded.
+
+## Architecture changes after the v0.1.1 baseline
+
+The preceding adaptation history describes the earlier owners. The revised source consolidates their duties in existing skills.
+
+| Previous playbook | Current owner |
+| --- | --- |
+| W07 bug reporting | [K11](../skills/bug-report/SKILL.md) |
+| W08 execution reporting | [K12](../skills/execution-report/SKILL.md) |
+| W11 session continuity | [K13](../skills/continuity/SKILL.md) |
+| W12 controlled improvement | [K14](../skills/improve/SKILL.md) |
+
+The former SubagentStart reminder moves to [OP-02 standalone briefs](../skills/orchestrate/references/delegation.md#standalone-brief) and the four role definitions. SessionStart supplies only a candidate. OP-02 selects the writer under the current grant and preserves separate investigation and proof duties. The [entry contract](../skills/orchestrate/references/entry-contract.md#changed-choices) owns the changed-choice receipt for all 24 principles. These changes retain the pinned source credit and require separate runtime validation.

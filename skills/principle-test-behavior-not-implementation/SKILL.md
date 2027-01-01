@@ -10,4 +10,4 @@ Choose concrete inputs and independently establish the expected result from the 
 
 Ask whether a wrong value, skipped effect or duplicate effect would fail the test. Then ask whether an internal rewrite preserving observable behavior would pass. Repair loose, circular or implementation-dependent assertions. Preserve required coverage and report remaining blind spots. Verification depth and methods depend on risk and project mechanisms. Screenshots support diagnosis and human review.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

@@ -208,11 +208,6 @@ try {
     if ($Event -ceq 'SessionStart') {
         $label = Require-Text $eventData 'source' 16
         if ($label -cnotin @('startup','resume','clear','compact','fork')) { throw 'Source' }
-    } elseif ($Event -ceq 'SubagentStart') {
-        $label = Require-Text $eventData 'agent_type' 32
-        $agent = Require-Text $eventData 'agent_id' 128
-        if ($label -cnotmatch '\Anstack:(worker|verifier|designer|critic)\z' -or
-            $agent -cnotmatch '\A[A-Za-z0-9_-]+\z') { throw 'Agent identity' }
     } else { throw 'Unsupported event' }
 
     $root = Assert-LocalPath $env:CLAUDE_PLUGIN_ROOT
@@ -331,9 +326,6 @@ try {
         'Before automatic activation verify loaded identity, physical association, adoption, current privacy, safe path access and exclusion or non-Git status. ' +
         'If uncertain use explicit entry only. Check B05 inventory freshness and B06 monitoring and incomplete effects. ' +
         'Prior evidence is historical. No grants, readiness, task, pickup or continuation follow from this event.'
-    if ($Event -ceq 'SubagentStart') {
-        $context += ' Require the standalone O01 brief and actual role restrictions. Use only the scoped evidence in the brief.'
-    }
     Check-Time
     Write-Response $notice $context
 } catch {

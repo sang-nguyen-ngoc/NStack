@@ -1,6 +1,6 @@
 # X01 Personal-state protocol
 
-This is the canonical association, personal-state, exclusion and lifecycle protocol. It defines obligations for actual future writers; reading creates no state or authorization. X01 owns association, [B01](../policies/authority.md) scope/holds, [B05](../policies/readiness.md) capability validity and [B02](../policies/evidence.md) classification and the single consequential safe-writer contract. [B06](../policies/continuity.md) owns continuity policy. [K13](../../continuity/SKILL.md) implements continuity actions and W11 coordinates handover and pickup.
+This is the canonical association, personal-state, exclusion and lifecycle protocol. It defines obligations for actual future writers; reading creates no state or authorization. X01 owns association, [B01](../policies/authority.md) scope/holds, [B05](../policies/readiness.md) capability validity and [B02](../policies/evidence.md) classification and the single consequential safe-writer contract. [B06](../policies/continuity.md) owns continuity policy. [K13](../../continuity/SKILL.md) owns continuity actions including handover and pickup.
 
 ## Identity and bounded lookup
 
@@ -85,7 +85,7 @@ Automatic preflight establishes context only for valid personally enabled associ
 
 For verified personal enablement, establish a minimal context capsule with current project/principal/policy pointers; actual startup coverage; inventory/approval freshness; changed/missing needs; monitoring/manual fallback; incomplete-operation/continuity pointers and holds. Selectively load K/W/P resources; full triggered principle reads remain mandatory. No private dump, unrelated transcript scan, evaluation, tests, external access or continuation follows activation.
 
-Resume/clear/fork/compaction refreshes identity/grants/freshness rather than a permanent initialized flag. Where supported keep a current-context receipt keyed to session/event epoch, project/principal, policy/record revision and actual assessment freshness. Restore minimal context without duplicate onboarding/effects. Identify unfinished work without pickup or resumption. Apply B06 monitoring and K13 reconciliation where relevant. The [two hook registrations](../../../hooks/hooks.json) and helper supply a bounded preflight. Silence proves no success.
+Use [X01 recovery](project-context.md#recovery-and-reassessment) on startup events and material re-entry. Silence proves no success.
 
 A disable request authorizes only its bounded enablement change after identity/storage/safe-writer checks. Preserve other records/deliverables and verify readback. If unavailable/unsafe disclose and offer owner-controlled native plugin disablement or explicit-only use; do not claim disabled, repair settings or require uninstall. Disablement does not cancel active effects or revoke unrelated tooling. Recheck actual loaded startup support before relying on disablement.
 

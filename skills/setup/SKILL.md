@@ -7,7 +7,7 @@ user-invocable: true
 
 # Personal readiness setup
 
-Intended entry `/nstack:setup`. Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) and use [O01](../orchestrate/SKILL.md) to coordinate this bounded setup request. This interface owns no second policy, workflow or routing loop. Apply the canonical policies through that entry.
+Intended entry `/nstack:setup`. Before first communication or action, use [entry](../orchestrate/references/entry-contract.md#entry-and-stops) including writing, monitoring and the trigger index. Use [B05](../orchestrate/policies/readiness.md) for requested capabilities and [X01](../orchestrate/references/project-context.md) for project facts. O01 coordinates this bounded request.
 
 Determine requested scope: initial discovery, incremental review/reassessment, preferences/configuration, personal adoption or disablement. Support existing/new and non-Git projects. Discover/reuse authoritative engineering knowledge and sufficient mechanisms proportionately; do not select technology or repeat completed architecture work by default.
 

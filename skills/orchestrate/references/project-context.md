@@ -1,6 +1,20 @@
 # X01 Project context
 
-Supply sourced, conflict-aware facts to O01 and selected B/K/W/A callers. Facts and configuration do not create grants. Read [entry](entry-contract.md), [authority](../policies/authority.md), [evidence](../policies/evidence.md) and [readiness](../policies/readiness.md). X01 owns association/configuration and the canonical [personal-state protocol](personal-state.md).
+Supply sourced, conflict-aware facts to O01 and selected B/K/W/A callers. Facts and configuration do not create grants. Use entry triggers for authority, evidence and readiness. X01 owns association/configuration and the canonical [personal-state protocol](personal-state.md).
+
+## Recovery and reassessment
+
+At entry, assignment, correction, switch, resume or compaction select only the facts needed for the decision. Use the current endpoint, obligations and pending effects to identify affected sources, identity, permissions, proof and applicable instructions. Reuse current evidence only while source, scope, access and retained context hold. Fresh actors check independently. Restore complete triggered sections, principles and technical guidance before reliance. Hold affected work on gaps.
+
+For SessionStart verify the candidate reference directory against the loaded plugin. Read entry-contract.md and personal-state.md there. Check physical association, enablement, privacy, exclusion, inventory freshness, B06 monitoring and incomplete operations. Use actual delivery and current approval evidence before automatic reliance. Use explicit entry with verified resources on uncertainty or unavailable delivery. Disclose observable limitations. No automatic task or continuation.
+
+Resume/clear/fork/compaction refreshes identity/grants/freshness rather than a permanent initialized flag. Where supported keep a current-context receipt keyed to session/event epoch, project/principal, policy/record revision and actual assessment freshness. Restore minimal context without duplicate onboarding/effects. Identify unfinished work without pickup or resumption. Apply B06 monitoring and K13 reconciliation where relevant. The [SessionStart registration](../../../hooks/hooks.json) and helper supply a bounded preflight. Silence proves no success.
+
+Classify each inherited claim independently. Mark known facts with current observation and evidence. Label inferred facts with their basis. Identify stale, invalidated, incomplete, unresolved and unknown items. Separate historical claims from revalidated evidence. Check actual records, project artifacts, workers, processes, data, runs, cleanup and external outcomes before reliance. Retain unresolved effects and their holds until reconciled. Reuse valid evidence. Recheck only affected claims after changes.
+
+Locate consequential decisions at their authoritative project source. Check scope, reason, version, evidence, approval, validity and supersession. A pointer cannot renew a grant. For missing or moved sources investigate within scope. Hold unresolved reliance. Follow relevant authorized project guides, issue records, decision notes, reviews and owner pointers. Check origin, completeness, time, target, revision, actual membership, interpretation and current applicability separately. Mark expired, partial or contradictory records and unknowns. Preserve original failures and reviewer additions. Historical observations alone cannot establish current behavior. Stop once the question is supported or the remaining gap is identified.
+
+Use [B06](../policies/continuity.md#pending-effects) and [K13](../../continuity/SKILL.md) for pending effects. Verify decisive originals against the same result. Missing evidence holds dependent proof. Reassess changed grants under B01 and affected claims under K07.
 
 ## Discover authoritative context proportionately
 

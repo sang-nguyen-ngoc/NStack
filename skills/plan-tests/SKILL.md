@@ -6,7 +6,7 @@ user-invocable: true
 
 # K03 Automation eligibility and scenario planning
 
-Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return planning needs to [O01](../orchestrate/SKILL.md) for [W03](../orchestrate/playbooks/test-planning.md). Direct use ends at the requested recommendation or plan. Apply the same readiness, principle, delegation and proof rules in either route.
+Before first communication or action, use [entry](../orchestrate/references/entry-contract.md#entry-and-stops) including writing, monitoring and the trigger index. Return planning needs to [O01](../orchestrate/SKILL.md) for [W03](../orchestrate/playbooks/test-planning.md). Direct use ends at the requested recommendation or plan. Apply the same readiness, principle, delegation and proof rules in either route.
 
 ## Decide what to automate
 
@@ -31,7 +31,7 @@ Weigh the benefit against implementation, execution and maintenance costs. Expla
 
 Explain why the layer suffices and what a lower layer would miss. Keep overlap only for distinct material proof. Use no fixed proportions. Leave visual correctness to humans. Screenshots and browser traces can support diagnostics.
 
-Use [K07](../verify/SKILL.md) to justify the simplest reliable method. Derive expected results independently of the application output and test assertions. Check whether shared logic could make two APIs agree on a wrong result. Identify important persistence, integrity or internal effects requiring permitted database evidence. Distinguish investigation queries from permanent assertions.
+Use [K07](../verify/SKILL.md) to justify the simplest reliable method. Use K07 independent expectation and OP-02 staged disclosure where required. Derive expected results independently of the application output and test assertions. Check whether shared logic could make two APIs agree on a wrong result. Identify important persistence, integrity or internal effects requiring permitted database evidence. Distinguish investigation queries from permanent assertions.
 
 ## Describe the scenarios
 
@@ -39,7 +39,7 @@ Use the [scenario prompts](../../templates/scenario-plan.md) or equivalent proje
 
 Check whether the planned evidence would detect a plausible wrong result, missing effect or skipped path. Check whether valid behavior could fail because of timing, invalid setup or incidental details. Explain how to distinguish an application defect from weak automation. Identify necessary independent setup proof and any justified project helper checks. Scale verification to risk and complexity. Reuse sufficient checks. A dedicated automation-code test may be useful. No universal unit layer applies.
 
-Specify reuse and proposed test changes, dependencies, regression implications and untested areas. Identify what K08 must establish, what K09 must select and which execution constraints and safety checks apply. Record missing access, readiness, assumptions and material decisions. Return the plan and approval needs to O01. Leave implementation detail flexible within approved intent, scope and outcomes. Planning grants no operational action.
+Specify reuse and proposed test changes, dependencies, regression implications and untested areas. Identify what K08 must establish, what K09 must select and which execution constraints and safety checks apply. Record missing access, readiness, assumptions and material decisions. Return the plan and approval needs to O01. Use W03 for exact scenario approval and affected DEC-14 renewal. Leave implementation detail flexible within approved intent, scope and outcomes. Planning grants no operational action.
 
 ## Example invocations
 

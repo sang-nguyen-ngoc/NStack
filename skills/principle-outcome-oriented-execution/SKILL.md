@@ -10,4 +10,4 @@ Define the intended end state and the behavior, coverage and safety that must su
 
 Sequence verified units with checks for each touched area. Avoid temporary compatibility code that has no consumer. At the planned endpoint verify the complete affected behavior and static contracts using the required methods and independent proof. Report unresolved differences and hold completion if required runtime evidence is missing.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

@@ -15,7 +15,7 @@ NStack adapts engineering practices from [Pstack](https://github.com/cursor/plug
 ### Prerequisites
 
 - Use native Windows and [Claude Code](https://code.claude.com/docs/en/setup) with an authorized account. The initial targets are the VS Code extension, its integrated terminal and the standalone CLI. NStack requires no WSL2 setup.
-- For the shell commands below, make sure `claude` is available and your environment can clone the GitHub repository. Check your organization's marketplace and plugin policies. The startup hooks require `powershell.exe` and permission to run the bundled read-only helper.
+- For the shell commands below, make sure `claude` is available and your environment can clone the GitHub repository. Check your organization's marketplace and plugin policies. The SessionStart hook requires `powershell.exe` and permission to run the bundled read-only helper.
 - Open the automation project you want to work on. Existing projects, new projects and projects without Git are eligible. The tools, test data, permissions and independent evidence you need depend on the task. NStack ships no test runner or required testing framework.
 
 ### Install for your user account
@@ -48,7 +48,7 @@ In Claude Code, ask for a read-only inventory of the tools you need. For a refun
 
 Review the findings, limits and proposed checks. Authorize any live evaluation before it runs. Review the results, confirm which tools are suitable and specify the permitted targets, actions and data. Setup can reuse valid decisions. It creates no personal records merely because you ran it.
 
-You can use explicit commands without automatic project enablement. To request automatic context for this project, ask setup to propose personal enablement and review the exact changes. See [personal state](docs/usage.md#personal-state-and-ordinary-project-deliverables).
+You can use explicit commands without automatic project enablement. The SessionStart helper supplies a candidate only. If startup context is missing, use explicit entry and check the loaded resources. To request automatic context for this project, ask setup to propose personal enablement and review the exact changes. See [personal state](docs/usage.md#personal-state-and-ordinary-project-deliverables).
 
 ### Plan your first test
 
@@ -62,6 +62,8 @@ Look for expected balances grounded in the policy, the data each scenario needs 
 
 ## Choose a workflow
 
+For a factual question about a supplied source, use `/nstack:explain restate this refund rule in plain language`. For architectural explanations, NStack uses a fresh read-only explainer and checks the evidence.
+
 Use `/nstack:orchestrate` for work that spans several steps. For a focused request, choose one of the [17 public skills](docs/usage.md#skill-invocations) and state the target and stopping point.
 
 | Goal | Start here |
@@ -72,7 +74,7 @@ Use `/nstack:orchestrate` for work that spans several steps. For a focused reque
 | Check data, select cases and run an authorized set | `/nstack:manage-data`, `/nstack:select-tests`, `/nstack:execute-tests` |
 | Investigate a failure and prepare a report | `/nstack:diagnose`, `/nstack:bug-report`, `/nstack:execution-report` |
 
-NStack checks the current scope and available evidence before acting. The coordinator delegates implementation, reviews the work and requires proof from a non-author against independent expectations. If a required control or check is missing, it pauses the affected work. Running tests, changing data and sending reports each need applicable authorization.
+NStack checks the current scope and available evidence before acting. The coordinator normally assigns one worker to implement a change. You can authorize direct work by the coordinator for a bounded change with settled behavior, known consumers and controlled effects. Either route requires independent non-author proof. If a required control or check is missing, it pauses the affected work. Running tests, changing data and sending reports each need applicable authorization.
 
 Keep your existing `CLAUDE.md`, project rules, skills and agents. NStack uses relevant project guidance within your permissions. If a project convention conflicts with a required check, resolve the conflict before continuing the affected work. You can also [designate a standalone technical skill](docs/usage.md#external-technical-guidance) for reference.
 

@@ -10,4 +10,4 @@ Trace a representative value from its source to the decision it affects. Identif
 
 Ask whether a new maintainer can locate the value and its writers in about 30 seconds. Use a difficult trace to identify the next simplification. Keep distinct authority, evidence and readiness owners and every required safety check.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

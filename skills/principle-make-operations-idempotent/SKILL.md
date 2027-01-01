@@ -10,4 +10,4 @@ Read current authorized state and compare it with the intended outcome. Apply on
 
 Check what happens on a second run and after each interruption. Use the applicable writer, ownership and recovery contracts. A temporary file and rename cannot establish writer coordination. For external effects require actual readback or sufficient duplicate prevention. Hold replay or compensation when the outcome, permission or safety is uncertain. Return the reconciled state and remaining unknowns.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

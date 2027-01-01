@@ -10,4 +10,4 @@ Establish the baseline, define the expected change and choose a check that can d
 
 Advance dependent work only after the required check succeeds. Preserve failures and investigate gaps. Keep independent authorized work available. End at the requested verified state without adding a commit, pull request or delivery step.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

@@ -20,27 +20,6 @@
           }
         ]
       }
-    ],
-    "SubagentStart": [
-      {
-        "matcher": "^nstack:(worker|verifier|designer|critic)$",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "powershell.exe",
-            "args": [
-              "-NoLogo",
-              "-NoProfile",
-              "-NonInteractive",
-              "-File",
-              "${CLAUDE_PLUGIN_ROOT}/scripts/startup-context.ps1",
-              "-Event",
-              "SubagentStart"
-            ],
-            "timeout": 6
-          }
-        ]
-      }
     ]
   }
 }

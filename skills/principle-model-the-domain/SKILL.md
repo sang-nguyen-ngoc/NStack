@@ -10,4 +10,4 @@ List the valid states, impossible combinations and permitted transitions. Distin
 
 Choose the simplest project representation that prevents invalid combinations and fits the actual access patterns. Consider a state model or keyed collection where scattered flags must change together. Keep clear local logic when a new abstraction would only add indirection. Show the affected cases and transitions to review. Leave schema and mechanism choices open.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

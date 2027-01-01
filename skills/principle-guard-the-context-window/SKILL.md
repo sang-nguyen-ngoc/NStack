@@ -10,4 +10,4 @@ Bound each phase by its question, relevant files, expected evidence and stopping
 
 Avoid repeated raw payloads and unrelated history. Preserve independent information boundaries and original evidence. Use the common monitoring contract when context quality degrades or a boundary approaches. Identify a safe stopping point and advise the owner. Only the owner controls interruption, handover, pickup, switching and continuation.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

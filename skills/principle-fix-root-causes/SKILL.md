@@ -12,4 +12,4 @@ For legitimate input, locate the missing handling. For impossible state, find it
 
 Give diagnosis the cause, counterevidence and remaining uncertainty. Route suspected product defects to investigation and reporting. Only authorized automation corrections may proceed under their own gates.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

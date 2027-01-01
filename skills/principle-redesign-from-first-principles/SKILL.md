@@ -10,4 +10,4 @@ Read affected contracts, callers, project conventions and evidence. Describe wha
 
 Show which assumptions and references would change, including tests, types, examples, documentation and rationale. Bring significant changes to the owner before implementation. Deliver approved changes in verified increments and preserve applicable equivalence and coverage. A design comparison grants no redesign authority.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

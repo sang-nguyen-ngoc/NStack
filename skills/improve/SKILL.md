@@ -6,7 +6,7 @@ user-invocable: true
 
 # K14 Controlled improvement
 
-Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md), [W12](../orchestrate/playbooks/controlled-improvement.md) and [B02 evidence](../orchestrate/policies/evidence.md). Observe and propose during ordinary work. O01 owns coordination. Apply B01 before any change. An improvement request or evaluation result alone does not authorize editing NStack.
+Before first communication or action, use [entry](../orchestrate/references/entry-contract.md#entry-and-stops) including writing, monitoring and the trigger index. Use O01 for the requested endpoint. Check X01 facts, B02 evidence and applicable B01 authority and B05 readiness. Observe and propose during ordinary work. O01 owns coordination. Apply B01 before any change. An improvement request or evaluation result alone does not authorize editing NStack.
 
 ## Identify a useful change
 
@@ -20,9 +20,13 @@ Classify the proposed change. Application defects require investigation and repo
 
 Use [K04](../design-methods/SKILL.md) for required competition and adversarial challenge. Use [K07](../verify/SKILL.md) and [A02](../../agents/verifier.md) for applicable independent proof. Apply B02 decision-trail assessment separately. Evaluate changes to delegation only after sufficient daily-use evidence. Never weaken required rigor on predicted savings.
 
-Before an authorized evaluation, specify the decision, tasks, baseline, variants, criteria, exclusion rules, controls and acceptance threshold. Compare equivalent conditions and include valid and failure cases. Check whether the change causes unrelated activation or lost coverage. Isolate outputs. Use neutral briefs and blinded labels where feasible. Keep scoring criteria and peer outputs out of generation. Use deterministic checks first and independent judgment for subjective claims. Check actual adherence, omissions, contamination and leakage against permitted evidence. Record all assigned runs and dropouts. Compare repeated trials when variability matters. Account for workload, limiting factors, confounds and spread. Label unresolved or noisy differences inconclusive.
+Obtain separate evaluation authority before experiments. Before an authorized evaluation, specify the decision, tasks, baseline, variants, criteria, exclusion rules, controls and acceptance threshold. Compare equivalent conditions and include valid and failure cases. Check whether the change causes unrelated activation or lost coverage. Isolate outputs. Use neutral briefs and blinded labels where feasible. Keep scoring criteria and peer outputs out of generation. Use deterministic checks first and independent judgment for subjective claims. Check actual adherence, omissions, contamination and leakage against permitted evidence. Record all assigned runs and dropouts. Compare repeated trials when variability matters. Account for workload, limiting factors, confounds and spread. Label unresolved or noisy differences inconclusive.
 
-Scale evaluation to the change. A mechanical wording correction can use focused preservation checks. A material policy or behavior change needs evidence appropriate to its impact. Report alternative explanations, test limits and what still requires independent proof. Preserve uncertain rationale. Present the supported proposal or pending decision through W12.
+Scale evaluation to the change. A mechanical wording correction can use focused preservation checks. A material policy or behavior change needs evidence appropriate to its impact. Report alternative explanations, test limits and what still requires independent proof. Preserve uncertain rationale. Present evidence, scope, alternatives, rationale, costs, risks, affected consumers, expected benefit, proof criteria, compatibility and recovery needs. Flag missing independence. Stop at the proposal unless separately authorized.
+
+## Approved maintenance
+
+Require explicit owner approval before editing NStack. Confirm exact resources, effects and grants. Reassess material scope and policy changes. Use OP-02 for distinct ownership and applicable assignments. Preserve attribution and project independence. Verify against the original failure and valid cases. Require independent K07 proof for engineering changes. O01 audits actual changes, controls, effectiveness and evidence. Reconcile provenance, affected callers and protocols. Report approved changes and unverified outcomes separately. A successful edit cannot establish improvement. Use B06 and B02 before uncertain effects.
 
 ## Reconcile source and updates
 

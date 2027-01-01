@@ -6,7 +6,7 @@ user-invocable: true
 
 # K02 Impact analysis
 
-Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Return the impact question to [O01](../orchestrate/SKILL.md) for [W02](../orchestrate/playbooks/impact-analysis.md). Direct use ends with the requested analysis. Apply the same readiness, principle, delegation and proof rules in either route.
+Before first communication or action, use [entry](../orchestrate/references/entry-contract.md#entry-and-stops) including writing, monitoring and the trigger index. Return the impact question to [O01](../orchestrate/SKILL.md) for [W02](../orchestrate/playbooks/impact-analysis.md). Direct use ends with the requested analysis. Apply the same readiness, principle, delegation and proof rules in either route.
 
 ## Trace the change
 
@@ -18,13 +18,13 @@ Trace direct effects and dependencies through shared business rules, data, permi
 
 Inspect relevant test paths, preconditions, expectations, assertions and results against independently established intent. Check current feature maps against actual evidence. Distinguish documented coverage, exercised behavior and verified adequacy. Flag stale descriptions, untested behavior and potential automation impact. Cite the specific deficiency before calling it verified.
 
-For affected tests recommend reuse, review, adaptation, addition, removal or further investigation. Explain what each proposal protects. Preserve meaningful coverage and verification strength. Identify equivalent coverage before proposing removal. Return material changes for W03 approval. A wider gap can justify proposing W10 for explicit owner initiation.
+For affected tests recommend reuse, review, adaptation, addition, removal or further investigation. Explain what each proposal protects. Preserve meaningful coverage and verification strength. Identify equivalent coverage before proposing removal. Return material changes for W03 approval. A wider gap can justify proposing W10. Start only on explicit owner initiation.
 
 ## Propose regression scope
 
 Under DEC-07 include new and modified tests, directly affected tests, dependent features and effects of approved shared changes. Add checks as evidence reveals further impact. Explain each inclusion and avoid repeating equivalent proof. Describe the smallest sufficient check for each material risk, including its expected effect and evidence.
 
-A large subset can remain targeted. Use technical and functional impact without a count or percentage cutoff. If the entire project regression suite is needed, explain why and flag the separate B01 gate. State what remains untested. Return the impact map, confidence, exclusions, unresolved dependencies, coverage proposals and regression rationale to O01. K09 owns concrete selection. Analysis grants no execution, edits or refactoring.
+A large subset can remain targeted. Use technical and functional impact without a count or percentage cutoff. If the entire project regression suite is needed, explain why and flag the separate B01 gate. State what remains untested. Return the impact map, confidence, exclusions, unresolved dependencies, coverage proposals and regression rationale to O01. K09 owns concrete selection and checks the union against whole-suite scope. Analysis grants no execution, edits or refactoring.
 
 ## Example invocations
 

@@ -6,7 +6,7 @@ user-invocable: true
 
 # K09 Select tests
 
-Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) for coordination. A direct selection ends with resolved test identities, constraints and gaps. Use [W05](../orchestrate/playbooks/test-execution.md) for execution requests. Selection grants no run, mutation or coverage change.
+Before first communication or action, use [entry](../orchestrate/references/entry-contract.md#entry-and-stops) including writing, monitoring and the trigger index. Use [O01](../orchestrate/SKILL.md) for coordination. A direct selection ends with resolved test identities, constraints and gaps. Use [W05](../orchestrate/playbooks/test-execution.md) for execution requests. Selection grants no run, mutation or coverage change.
 
 ## Resolve membership
 
@@ -27,7 +27,7 @@ Allow multiple applicable classifications. Check combinations for contradictions
 
 Include new and modified tests for verification. Under DEC-07 select sufficient additional tests by demonstrated technical and functional impact. Cover directly affected behavior, cross-feature dependencies, approved shared changes and new impact found during investigation. Avoid needless repetition. A large subset can remain targeted regardless of count or percentage. Consider equivalence after authorized refactoring and affected features after owner-initiated reconciliation. Refer comprehensive review to W10 when explicitly requested.
 
-Compare resolved membership with the actual entire regression suite, including the union of selections. If all are needed, explain why. Require [B01](../orchestrate/policies/authority.md) owner approval or a valid defined prior workflow grant for that whole-suite run. A release or schedule grants nothing. Hold the full run when uncovered. Keep independently justified authorized targeted work available.
+Recheck actual scope against B01 before each expansion. Compare resolved membership with the actual entire regression suite, including the union of selections. If all are needed, explain why. Require [B01](../orchestrate/policies/authority.md) owner approval or a valid defined prior workflow grant for that whole-suite run. A release or schedule grants nothing. Hold the full run when uncovered. Reassess the union after each change. Keep independently justified authorized targeted work available.
 
 Return selected identities, project selection mechanism, classification, behavior mapping, rationale, constraints, dependencies, exclusions, untested areas and grant needs. Distinguish proposed, resolved and executed scope. [K10](../execute-tests/SKILL.md) records actual execution.
 

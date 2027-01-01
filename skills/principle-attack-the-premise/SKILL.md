@@ -10,4 +10,4 @@ Before another fix, write the assumption all failed attempts relied on. Use the 
 
 If the assumption fails, trace the common condition it missed. For example, if failures follow a shared account across workers, investigate account ownership before adding waits. Give diagnosis the discriminating evidence and the proposed change in direction. If you cannot test the assumption, hold the next speculative fix.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

@@ -10,4 +10,4 @@ Investigate the relevant evidence and existing grants first. Make bounded revers
 
 When uncertainty affects intent, authority, safety or the result, stop the affected action. Present the concrete decision, options and consequences. Preserve all approval gates, including those for implementation, data, delivery, continuity and maintenance. Reversibility, silence and future review confer no permission.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

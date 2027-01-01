@@ -10,4 +10,4 @@ Trace each input to the point where it crosses a trust boundary. Parse external 
 
 Inside a verified contract, remove redundant checks only when the invariant holds for every caller. Recheck permissions, target, ownership and live preconditions at the operation that depends on them. A validated identifier proves neither access nor current remote state. Show engineering or review which boundary protects each invariant.
 
-Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Record a changed-decision receipt only for a choice it changed.
+Apply this constraint within the selected task under [common entry](../orchestrate/references/entry-contract.md). It grants no action. Follow the [entry rule for changed choices](../orchestrate/references/entry-contract.md#changed-choices).

@@ -7,7 +7,7 @@ user-invocable: true
 
 # K08 Manage test data
 
-Before your first response, read and apply the [writing discipline](../orchestrate/references/entry-contract.md#writing-discipline). Read [common entry](../orchestrate/references/entry-contract.md) in full. Use [O01](../orchestrate/SKILL.md) for coordination. Apply [B03](../orchestrate/policies/data-safety.md) and [B04](../orchestrate/policies/execution-safety.md) before discovery or effects. Direct use stops at the requested state check or authorized lifecycle operation. For a workflow stage O01 reads this definition under the current grant. A data request grants no test run or code change.
+Before first communication or action, use [entry](../orchestrate/references/entry-contract.md#entry-and-stops) including writing, monitoring and the trigger index. Use [O01](../orchestrate/SKILL.md) for coordination. Apply [B03](../orchestrate/policies/data-safety.md) and [B04](../orchestrate/policies/execution-safety.md) before stateful discovery or effects. Direct use stops at the requested state check or authorized lifecycle operation. For a workflow stage O01 reads this definition under the current grant. A data request grants no test run or code change.
 
 ## Verify prerequisites
 
@@ -21,13 +21,13 @@ Use lightweight checks of actual state on each use. Reuse current proof. Investi
 
 1. Discover relevant records in the selected environment, including after a switch. Validate identity, ownership and actual values against the required state. Reuse valid persistent prerequisites and stable read-only references. Prevent tests from invalidating shared prerequisites.
 2. Preserve evidence of unexpected absence, modification, staleness or conflict. Investigate and report origin, effect, affected dependents and uncertainty. Reconcile external changes before acting. Preserve newer changes and recheck ownership and safety at the point of mutation. Hold unresolved ownership or interference.
-3. Under B03 create necessary missing owned prerequisites. Restore invalid owned state only when safe. Where restoration is unsafe or impractical, establish a suitable replacement if permitted and safe. Record the reason and old and new identities. Avoid duplicates and uncontrolled accumulation. Recheck actual state and dependencies before use.
+3. Before uncertain local or external effects prepare B06 pending identity with B02. Under B03 create necessary missing owned prerequisites. Restore invalid owned state only when safe. Where restoration is unsafe or impractical, establish a suitable replacement if permitted and safe. Record the reason and old and new identities. Avoid duplicates and uncontrolled accumulation. Recheck actual state and dependencies before use.
 4. Establish only the temporary data needed by this execution. Track ownership, dependencies and cleanup responsibility. Verify the individual test can start without another test having run. Return the current precondition evidence, scope, confidence and limits to O01.
 5. Fail fast if required state cannot be established. Identify setup, environment or dependency failure and stop dependent tests. Preserve diagnostics and return unexpected failures to O01 for K06/W06 investigation. Hold dependent tests until valid state is established. Continue unaffected authorized work.
 
 ## Reconcile and clean up
 
-Preserve diagnostics under B02 before cleanup on success, failure or interruption. Separate valid persistent data, temporary residue and uncertain writes. Check actual state and active users before retry, compensation or cleanup. Use B06 and K13 for interrupted operations. Check for live work and reconcile state before treating anything as stale. Hold unresolved effects and dependent work. Never replay a write blindly.
+Recheck B03 ownership and B04 controls through cleanup. Preserve diagnostics under B02 before cleanup on success, failure or interruption. Separate valid persistent data, temporary residue and uncertain writes. Check actual state and active users before retry, compensation or cleanup. Use B06 and K13 for interrupted operations. Check for live work and reconcile state before treating anything as stale. Hold unresolved effects and dependent work. Never replay a write blindly.
 
 Retain valid persistent prerequisites. Clean only safe owned temporary residue through the project mechanism within grants, business rules, dependencies and retention requirements. Verify the outcome. Report retained records and reasons, unresolved effects, cleanup failures, recovery obligations and evidence. Keep cleanup distinct from the test verdict.
 
